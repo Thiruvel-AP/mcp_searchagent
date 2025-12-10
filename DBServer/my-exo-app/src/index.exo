@@ -1,0 +1,11 @@
+@postgres
+module YourApp { 
+  @access(true)
+  @table("user_task_log_table")
+  type UserTaskLog {
+    @pk
+    id: Int = autoIncrement()
+    task: String
+    llm_output: String
+  }
+}

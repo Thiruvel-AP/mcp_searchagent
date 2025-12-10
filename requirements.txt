@@ -1,0 +1,6 @@
+ollama
+fastapi
+requests
+uvicorn
+mcp[cli]
+tavily-python
