@@ -156,10 +156,11 @@ pip install -r requirements.txt
 ### Configure environment
 
 ```bash
-cp .env.example .env
+# Keep your real keys out of Git (run once per clone)
+git update-index --skip-worktree .env
 ```
 
-Edit `.env`:
+Then replace the placeholders in `.env`. The full setup steps are at the top of that file:
 
 ```env
 TAVILY_API_KEY=your_tavily_api_key
@@ -209,7 +210,7 @@ python main.py
 
 ## Security Note
 
-> ⚠️ The `.env` file in the current repo contains live credentials. Rotate your Tavily API key and PostgreSQL password, then add `.env` to `.gitignore`. A `.env.example` with placeholder values should be committed instead.
+> The `.env` file in this repo holds placeholders only. Run the `skip-worktree` command above before adding real keys, so they are never committed.
 
 The hardcoded absolute Windows path in `DBConnections_EXOserver.py` (`D:\\VS_Codes\\...`) should be replaced with a relative path or `os.path.dirname(__file__)` before deployment or sharing.
 
