@@ -220,7 +220,7 @@ The hardcoded absolute Windows path in `DBConnections_EXOserver.py` (`D:\\VS_Cod
 
 **Thiruvel Andagurunathan Pandian** — MSc Data Science, University of Bristol  
 Building agentic AI systems that bridge LLM reasoning, live data retrieval, and structured persistence.  
-📍 Bristol, UK · **Eligible for Skilled Worker Visa sponsorship** · Open to UK roles
+Bristol, UK · Open to data science and AI roles across the UK
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Thiruvel-AP)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/Thiruvel-AP)
